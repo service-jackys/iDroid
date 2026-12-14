@@ -1,4 +1,5 @@
 # Builds the Android app with every part (ikernel, fwprep, the GPU path, the speaker's driver,
+# Comment added so that GitHub registers the workflows on this fork.
 # the IPA installer and DNS bridge), as scripts/build-*.sh do by hand, and keeps it as the run's
 # artifact. A tag v* also puts it on that tag's release: a release made here is the latest at
 # once (not a pre-release), which the app's check for new versions offers (UpdateCheck.java).
